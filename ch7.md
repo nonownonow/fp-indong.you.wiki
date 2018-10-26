@@ -1,0 +1,3 @@
+307p -7
+DEFAULT, => "DEFAULT"
+DFAULT모두 오타인듯.
